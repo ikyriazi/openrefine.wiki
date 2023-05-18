@@ -174,19 +174,18 @@ The schema is used to describe how the data in each row is mapped to Wikidata pr
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
 ##### <u>Reconciled items</u>
-First `add item` in the schema and drag & drop the reconciled column `Datenset (reconciled)` there (since we are creating Wikidata instances/items for each dataset). 
+First `add item` into the schema and drag & drop the reconciled column `Τίτλος αρχείου [el]` there (since we are creating Wikidata instances/items for each archive). 
 
-![create-wikidata-schema-part-1](https://user-images.githubusercontent.com/1244398/203793844-637a68a1-db1e-4803-9b69-1c9c333f9907.gif)
 
 ##### <u>Terms</u>
 Now `add terms` to the schema to specify the Wikidata item label and description for different languages.
 
-| Schema terms | Language | Term values |
+| Item terms | Language | Term values |
 | --- | --- | --- |
-| Label | en | column: `Datenset [en]` |
-| Label | de | column: `Datenset [de]` |
-| Description | en | column: `Beschreibung [en]` |
-| Description | de | column: `Beschreibung [de]` |
+| Label | el | column: `Τίτλος αρχείου [el]` |
+| Label | en | column: `Τίτλος αρχείου [en]` |
+| Description | el | column: `Περιγραφή [el]` |
+| Description | en | column: `Περιγραφή [en]` |
 
 ![create-wikidata-schema-part-2](https://user-images.githubusercontent.com/1244398/203787919-ad7b1619-440b-4bb2-b4b3-0037b1814e1c.gif)
 
