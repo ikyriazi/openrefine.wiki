@@ -55,8 +55,9 @@ In the opened-up dialog box you get the possibility to define the separator (in 
 
 → The same principle (splitting a column) should be applied also to the column `Χρονολογία(ες) συλλογής`, so that we will get separate columns for the start and the end of the covered archival periods. 
 
-→ After splitting the column `Χρονολογία(ες) συλλογής`, the two newly created columns <u>should be renamed</u> to `Αρχή συλλογής` and `Τέλος συλλογής`. (see `Edit column` → `Rename this column...`). 
-Note: the value `1930D` in the Ioannis Psycharis Archive indicates that this is a decade. For valid date formats for Wikidata, have a look [here](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine/Editing/Schema_alignment#Dates). 
+→ After splitting the column `Χρονολογία(ες) συλλογής`, the two newly created columns **should be renamed** to `Αρχή συλλογής` and `Τέλος συλλογής` (see `Edit column` → `Rename this column...`). 
+
+<u>Note</u>: the value `1930D` in the Ioannis Psycharis Archive indicates that this is a decade. For valid date formats to be uploaded to Wikidata, have a look [here](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine/Editing/Schema_alignment#Dates). 
 
 
 #### Trim leading whitespaces
