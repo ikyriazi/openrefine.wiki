@@ -109,7 +109,7 @@ After the Wikidata reconciliation has been completed, each cell should get a lis
 ### Create Wikidata schema in OpenRefine
 After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns: `Τίτλος αρχείου [el]`, `Τίτλος αρχείου [en]`, `Παραγωγός`, `Φορέας / Αποθετήριο`, `Γλώσσα τεκμηρίων 1`, `Γλώσσα τεκμηρίων 2`, `Γλώσσα τεκμηρίων 3`. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [archives_Reconciled_noSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_noSchema.openrefine.tar.gz)
 
-Our data should look like this:
+Our data should look like this (open image in a new tab):
 
 <img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d71b570b-c135-4671-9c66-7626016c79cd">
 
