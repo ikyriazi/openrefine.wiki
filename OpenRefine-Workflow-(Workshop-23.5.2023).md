@@ -8,8 +8,6 @@ The following steps are the ones presented and worked with during the workshop o
 - [Reconcile data](#reconcile-data)
   - [Adding Wikidata reconciliation services](#adding-wikidata-reconciliation-services)
   - [Matching cell values to reconciliation results](#matching-cell-values-to-reconciliation-results)
-  - [Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns](#mapping-table-for-the-objekttypen-1-and-objekttypen-2-columns)
-  - [Mapping table for the `Lizenz der Metadaten` column](#mapping-table-for-the-lizenz-der-metadaten-column)
 
 **Part B**
 - [Create Wikidata schema in OpenRefine](#create-wikidata-schema-in-openrefine)
