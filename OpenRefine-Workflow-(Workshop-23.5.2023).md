@@ -117,6 +117,13 @@ Our data should look like this (open image in a new tab):
 
 Our data is ready to be uploaded to Wikidata, however **we need first to create a schema** based on a mapping model, which we design ourselves:
 
+| Property (predicate) | Property qualifier |
+| --- | --- |
+| instance of | |
+| collection creator | |
+| start of covered period | |
+| end of covered period | |
+
 #### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
 
