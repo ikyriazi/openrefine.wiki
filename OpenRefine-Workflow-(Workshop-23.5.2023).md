@@ -197,12 +197,11 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
-| instance of ([P31](https://www.wikidata.org/wiki/Property:P31)) | fix value: open data ([Q309901](https://www.wikidata.org/wiki/Q309901)) | - | - |
-| ~ | fix value: data set ([Q1172284](https://www.wikidata.org/wiki/Q1172284)) | - | - |
+| instance of ([P31](https://www.wikidata.org/wiki/Property:P31)) | fixed value: open data ([Q309901](https://www.wikidata.org/wiki/Q309901)) | - | - |
+| ~ | fixed value: data set ([Q1172284](https://www.wikidata.org/wiki/Q1172284)) | - | - |
 | creator ([P170](https://www.wikidata.org/wiki/Property:P170)) | column: `Institution (reconciled)` | - | - |
 | described at URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column: `URL (CdV)` | language of work or name ([P407](https://www.wikidata.org/wiki/Property:P407)) | German ([Q188](https://www.wikidata.org/wiki/Q188)) |
 
-![create-wikidata-schema-part-3](https://user-images.githubusercontent.com/1244398/203798412-fef75263-46c2-4484-b850-02d9e68a94bf.gif)
 
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
