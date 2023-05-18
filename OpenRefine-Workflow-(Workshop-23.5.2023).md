@@ -51,7 +51,7 @@ This is where the function of splitting a column into several columns comes in h
 In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. It is suggested that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process:
 
 <img width="505" alt="splitColumns_dialogBox" src="https://github.com/ikyriazi/openrefine/assets/2911489/ff1b05a3-9edf-4982-b3cf-1dbf5e8c81f4">
-<br/>
+<br/><br/>
 
 → The same principle (splitting a column) should be applied also to the column `Χρονολογία(ες) συλλογής`, so that we will get separate columns for the start and the end of the covered archival periods.
 
