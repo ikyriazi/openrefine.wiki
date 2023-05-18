@@ -192,8 +192,8 @@ Your screen should now look like this (don't forget to regularly press the `Save
 
 
 ##### <u>Statements</u>
-Now `add statements` to the schema to specify which Wikidata properties or qualifiers the values in the columns should be assigned to for each row. 
-You can also specify fix values for Wikidata properties and qualifiers that all items should have in common.
+Now `add statements` to the schema to specify the Wikidata properties or qualifiers, the column values should be assigned to. 
+You can also specify fixed values for Wikidata properties and qualifiers, which should be common for all items.
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
