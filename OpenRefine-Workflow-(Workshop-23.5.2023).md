@@ -109,11 +109,11 @@ After the Wikidata reconciliation has been completed, each cell should get a lis
 ### Create Wikidata schema in OpenRefine
 After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns: `Τίτλος αρχείου [el]`, `Τίτλος αρχείου [en]`, `Παραγωγός`, `Φορέας / Αποθετήριο`, `Γλώσσα τεκμηρίων 1`, `Γλώσσα τεκμηρίων 2`, `Γλώσσα τεκμηρίων 3`. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [archives_Reconciled_noSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_noSchema.openrefine.tar.gz)
 
-<u>Note:</u> In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
+Our data should look like this:
 
-<img width="1242" alt="reconciledData" src="https://user-images.githubusercontent.com/2911489/203301508-6292f147-cdb4-4392-b1d2-28253efa2d5e.png">
+<img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d71b570b-c135-4671-9c66-7626016c79cd">
 
-Our data is now ready to be uploaded, however **we need first to create a schema** for mapping our data to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
+Our data is now ready to be uploaded to Wikidata, however **we need first to create a schema** for mapping to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
 
 #### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
