@@ -107,7 +107,7 @@ After the Wikidata reconciliation has been completed, each cell should get a lis
 
 ## Part B
 ### Create Wikidata schema in OpenRefine
-After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns: `Τίτλος αρχείου [el]`, `Τίτλος αρχείου [en]`, `Παραγωγός`, `Φορέας / Αποθετήριο`, `Γλώσσα τεκμηρίων 1`, `Γλώσσα τεκμηρίων 2`, `Γλώσσα τεκμηρίων 3`. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [datasets_Reconciled_noSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_noSchema.tar.gz)
+After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns: `Τίτλος αρχείου [el]`, `Τίτλος αρχείου [en]`, `Παραγωγός`, `Φορέας / Αποθετήριο`, `Γλώσσα τεκμηρίων 1`, `Γλώσσα τεκμηρίων 2`, `Γλώσσα τεκμηρίων 3`. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [archives_Reconciled_noSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_noSchema.openrefine.tar.gz)
 
 <u>Note:</u> In the following image, the columns we worked with (`Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`) have been reconciled against the English Wikidata reconciliation service, this is why you are seeing the results in English (rather than in German).
 
