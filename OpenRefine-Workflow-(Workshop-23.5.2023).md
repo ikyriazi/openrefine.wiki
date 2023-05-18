@@ -119,7 +119,7 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 
 | Property (predicate) | Property qualifier (required) |
 | --- | --- |
-| instance of / είναι | |
+| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | |
 | collection creator / παραγωγός συλλογής | |
 | start of covered period / αρχική ημερομηνία περιεχομένου| |
 | end of covered period / τελική ημερομηνία περιεχομένου | |
