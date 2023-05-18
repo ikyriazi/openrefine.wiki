@@ -11,6 +11,7 @@ The following steps are the ones presented and worked with during the workshop o
 
 **Part B**
 - [Create Wikidata schema in OpenRefine](#create-wikidata-schema-in-openrefine)
+  - [Design the mapping model](#design-the-mapping-model)
   - [Create a new schema](#create-a-new-schema)
   - [Understanding the Wikidata schema architecture](#understanding-the-wikidata-schema-architecture)
   - [Fill the schema](#fill-the-schema)
