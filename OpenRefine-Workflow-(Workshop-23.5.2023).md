@@ -45,7 +45,8 @@ For this part we will work with the column `Γλώσσα τεκμηρίων`. Th
 
 This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Γλώσσα τεκμηρίων`:
 
-<img width="416" alt="splittingColumns" src="https://user-images.githubusercontent.com/2911489/202912568-6368a1f7-af16-4a62-803f-661bb402e66a.png">
+<img width="416" alt="splittingColumns" src="https://github.com/ikyriazi/openrefine/assets/2911489/d6b86ff7-ec28-44cb-9c8b-074536771bf2">
+
 
 In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. It is suggested that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process:
 
