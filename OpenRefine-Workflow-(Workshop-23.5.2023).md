@@ -130,7 +130,7 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) |
 
 #### Create the schema in OpenRefine
-In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
+In order to implement the designed model, we will need to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
 
 <img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
 
