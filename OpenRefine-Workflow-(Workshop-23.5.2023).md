@@ -69,9 +69,9 @@ After having executed this operation, there should be no whitespace before any v
 
 ### Reconcile data
 
-After having cleaned out data it is now time to match them to existing Wikidata entities before uploading them. This is what is known as **reconciliation** and in this workshop it will be applied to three columns: `Objekttypen 1`, `Objekttypen 2` and `Lizenz der Metadaten`. The rest of the columns have been already reconciled (blue values) or they will be used as literals/strings or be ignored (plain text).
+After having cleaned out data it is now time to match them to existing Wikidata entities before uploading them. This is what is known as **reconciliation** and in this workshop it will be applied to the columns related to the archive's title, its language and location, as well as its collection creator.
 
-For each of the three columns we will have to select the `Reconcile` option:
+For each of the respective columns we will have to select the `Reconcile` option:
  
 <img width="309" alt="startReconciling" src="https://user-images.githubusercontent.com/2911489/202917903-08a86042-dc5c-4949-bd6b-7c85aaf0a517.png">
 
@@ -95,7 +95,7 @@ By clicking on `Start reconciling...` you will trigger the reconciliation proces
 
 #### Matching cell values to reconciliation results
 
-After the Wikiata reconciliation has been completed, each cell should get a list of possible matches, as indicated by the following example:
+After the Wikidata reconciliation has been completed, each cell should get a list of possible matches, as indicated by the following example:
 
 <img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
 
