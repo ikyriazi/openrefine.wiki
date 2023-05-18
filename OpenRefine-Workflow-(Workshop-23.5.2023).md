@@ -41,7 +41,7 @@ A short hint on **reconciliation**: Reconciliation is the process of matching a 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
 #### Splitting a column into several columns
-For this part we will work with the column `Γλώσσα τεκμηρίων`. This column includes the language(s) in which the archival items are written. As this is information with corresponding items in Wikidata, we will first need to reconcile it. However, some data (rows) includes more than one languages, e.g. the Ioannis Psycharis Archive (row 3), which includes material in `Γαλλικά`, `Ελληνικά` and `Ιταλικά`. In order to reconcile these values, we will first need to get them in separate columns.
+For this part we will first work with the column `Γλώσσα τεκμηρίων`. This column includes the language(s) in which the archival items are written. As this is information with corresponding items in Wikidata, we will first need to reconcile it. However, some data (rows) includes more than one languages, e.g. the Ioannis Psycharis Archive (row 3), which includes material in `Γαλλικά`, `Ελληνικά` and `Ιταλικά`. In order to reconcile these values, we will first need to get them in separate columns.
 
 This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Γλώσσα τεκμηρίων`:
 
@@ -52,9 +52,11 @@ In the opened-up dialog box you get the possibility to define the separator (in 
 
 <img width="505" alt="splitColumns_dialogBox" src="https://github.com/ikyriazi/openrefine/assets/2911489/ff1b05a3-9edf-4982-b3cf-1dbf5e8c81f4">
 
+The same principle (splitting a column) should be applied also to the column `Χρονολογία(ες) συλλογής`, so that we will get separate columns for the start and the end of the covered archival period.
+
 
 #### Trim leading whitespaces
-If you check the newly created column `Γλώσσα τεκμηρίων 2`, you will notice that the filled cells (rows 1 and 3) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
+If you check the newly created columns `Γλώσσα τεκμηρίων 2` and `Γλώσσα τεκμηρίων 3`, you will notice that the filled cells (rows 1 and 3) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
 
 <img width="441" alt="trimWhitespace" src="https://github.com/ikyriazi/openrefine/assets/2911489/d7fa136e-220f-4397-a6e1-ac1413d3f3ad">
 
