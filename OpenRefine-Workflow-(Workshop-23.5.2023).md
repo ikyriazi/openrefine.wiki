@@ -36,7 +36,7 @@ After importing your data your screen should look like this (open eventually the
 As you examine now your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually <u>reconciled</u> values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our datasets to Wikidata.
 
 A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.<br/><br/><br/> -->
-<br/><br/><br/>
+<br/><br/>
 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
