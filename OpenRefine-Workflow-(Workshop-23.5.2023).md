@@ -12,7 +12,7 @@ The following steps are the ones presented and worked with during the workshop o
 **Part B**
 - [Create Wikidata schema in OpenRefine](#create-wikidata-schema-in-openrefine)
   - [Design the mapping model](#design-the-mapping-model)
-  - [Create a new schema](#create-a-new-schema)
+  - [Create the schema in OpenRefine](#create-the-schema-in-openrefine)
   - [Understanding the Wikidata schema architecture](#understanding-the-wikidata-schema-architecture)
   - [Fill the schema](#fill-the-schema)
 - [Upload data](#upload-data)
@@ -129,7 +129,7 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) |
 
-#### Create a new schema
+#### Create the schema in OpenRefine
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
 
 <img width="260" alt="schemaMenu" src="https://user-images.githubusercontent.com/2911489/203305293-d880d414-3463-48c4-8c0f-dc2560ca9645.png">
