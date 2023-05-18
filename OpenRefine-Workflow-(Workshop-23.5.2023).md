@@ -43,7 +43,7 @@ Before we reconcile our data (= match them with Wikidata items) and upload them 
 #### Splitting a column into several columns
 For this part we will work with the column `Γλώσσα τεκμηρίων`. This column includes the language(s) in which the archival items are written. As this is information with corresponding items in Wikidata, we will first need to reconcile it. However, some data (rows) includes more than one languages, e.g. the Ioannis Psycharis Archive (row 3), which includes material in `Γαλλικά`, `Ελληνικά` and `Ιταλικά`. In order to reconcile these values, we will first need to get them in separate columns.
 
-This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Objekttypen`:
+This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Γλώσσα τεκμηρίων`:
 
 <img width="416" alt="splittingColumns" src="https://user-images.githubusercontent.com/2911489/202912568-6368a1f7-af16-4a62-803f-661bb402e66a.png">
 
