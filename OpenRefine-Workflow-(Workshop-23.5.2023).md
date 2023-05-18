@@ -27,8 +27,7 @@ The first step in our workflow is the import of the project file, with contains 
 
 After importing your data your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
 
-![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
-
+![importData2](https://github.com/ikyriazi/openrefine/assets/2911489/bb4f977b-2e2b-4417-bcde-f29bca0ba7c1)
 
 In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows" on the top of your window:
 
