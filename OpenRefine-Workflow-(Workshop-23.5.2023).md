@@ -187,7 +187,9 @@ Now `add terms` to the schema to specify the Wikidata item label and description
 | Description | el | column: `Περιγραφή [el]` |
 | Description | en | column: `Περιγραφή [en]` |
 
-![create-wikidata-schema-part-2](https://user-images.githubusercontent.com/1244398/203787919-ad7b1619-440b-4bb2-b4b3-0037b1814e1c.gif)
+Your screen should now look like this (don't forget to regularly press the `Save schema` button):
+![Terms within schema](https://github.com/ikyriazi/openrefine/assets/2911489/6cbb947f-cb83-4078-8a2a-3635c2d5de9e)
+
 
 ##### <u>Statements</u>
 Now `add statements` to the schema to specify which Wikidata properties or qualifiers the values in the columns should be assigned to for each row. 
