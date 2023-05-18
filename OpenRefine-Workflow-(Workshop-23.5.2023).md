@@ -100,33 +100,10 @@ By clicking on `Start reconciling...` you will trigger the reconciliation proces
 
 After the Wikidata reconciliation has been completed, each cell should get a list of possible matches, as indicated by the following example:
 
-<img width="207" alt="reconciliation example" src="https://user-images.githubusercontent.com/2911489/202920912-5c67a04e-9fd8-456e-9211-7a7442cdb3ce.png">
+<img width="207" alt="reconciliation example" src="https://github.com/ikyriazi/openrefine/assets/2911489/79b6886f-f5c6-447a-9d42-278afd745c95">
 
-According to the [data model](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) of the project, there are specific Wikidata items to match the cell values with. These items can be found in the **mapping tables** below and determine which value among the reconciliation results should be chosen. <u>It must be noted</u> that possibly a desired Wikidata item is not listed in the results list. If this is the case, we can select the `Search for match` option, in order to search for the desired Wikidata item ourselves. If Wikidata doesn't have a matching item at all (which is not the case in this project), one can create a new item by clicking on `Create new item`. If the item has been indeed listed in the results (e.g. `Abbild` in the example above), we can click on its `double tick symbol`, in order to match the item to this cell and all identical ones.
+<u>It must be noted</u> that possibly a desired Wikidata item is not listed in the results list. If this is the case, we need first to try the `Search for match` option, in order to search for the desired Wikidata item ourselves. If Wikidata doesn't have a matching item at all, one can create a new item by clicking on `Create new item`. If the item has been indeed listed in the results (e.g. `Αγγλικά` in the example above), we can click on its `double tick symbol`, in order to match the item to this cell and all identical ones in the column.
 
-#### Mapping table for the `Objekttypen 1` and `Objekttypen 2` columns
-| Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
-| --- | --- | --- | --- |
-| Text | [Q234460](https://www.wikidata.org/wiki/Q234460) | Text | text |
-| Bild | [Q478798](https://www.wikidata.org/wiki/Q478798) | Abbild | image |
-| Ton | [Q3302947](https://www.wikidata.org/wiki/Q3302947) | Tonaufnahme | audio recording |
-| Video | [Q34508](https://www.wikidata.org/wiki/Q34508) | Videotechnik | video recording |
-| Software | [Q7397](https://www.wikidata.org/wiki/Q7397) | Software | software |
-| Modell | [Q1979154](https://www.wikidata.org/wiki/Q1979154) | Modell | model |
-
-#### Mapping table for the `Lizenz der Metadaten` column
-| Cell value | Wikidata item ID | Wikidata label [de] | Wikidata label [en] |
-| --- | --- | --- | --- |
-| public domain | [Q7257361](https://www.wikidata.org/wiki/Q7257361) | [no label] | Creative Commons Public Domain Mark |
-| CC0 1.0 | [Q6938433](https://www.wikidata.org/wiki/Q6938433) | CC0 | CC0 |
-| CC BY | [Q6905323](https://www.wikidata.org/wiki/Q6905323) | Creative Commons Namensnennung | Creative Commons Attribution |
-| CC BY 3.0 | [Q14947546](https://www.wikidata.org/wiki/Q14947546) | Creative Commons Namensnennung 3.0 Unported | Creative Commons Attribution 3.0 Unported |
-| CC BY 3.0 DE | [Q62619894](https://www.wikidata.org/wiki/Q62619894) | Creative-Commons-Lizenz „Namensnennung 3.0 Deutschland“ | Creative Commons Attribution 3.0 Germany |
-| CC BY 4.0 | [Q20007257](https://www.wikidata.org/wiki/Q20007257) | Creative Commons Namensnennung 4.0 International | Creative Commons Attribution 4.0 International |
-| CC BY-SA | [Q6905942](https://www.wikidata.org/wiki/Q6905942) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen | Creative Commons Attribution-ShareAlike |
-| CC BY-SA 3.0 | [Q14946043](https://www.wikidata.org/wiki/Q14946043) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Generisch | Creative Commons Attribution-ShareAlike 3.0 Unported |
-| CC BY-SA 3.0 DE | [Q42716613](https://www.wikidata.org/wiki/Q42716613) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0 Deutschland | Creative Commons Attribution-ShareAlike 3.0 Germany |
-| CC BY-SA 4.0 | [Q18199165](https://www.wikidata.org/wiki/Q18199165) | Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 international | Creative Commons Attribution-ShareAlike 4.0 International |
 
 <br/><br/>
 
