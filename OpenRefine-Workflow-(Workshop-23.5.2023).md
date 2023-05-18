@@ -77,13 +77,13 @@ For each of the respective columns we will have to select the `Reconcile` option
 
 
 #### Adding Wikidata reconciliation services
-<u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). Although this could be enough for our purposes, we will also install the German **Wikidata reconciliation service**. The difference between them lies only in the language in which we receive the reconciliation results.
+<u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). For our purposes, we will also install the Greek **Wikidata reconciliation service**. The difference between them lies only in the language in which we receive the reconciliation results.
 
 After having clicked on `Start reconciling...` we get the following dialog box:
 
-<img width="901" alt="reconcileDialogBox" src="https://user-images.githubusercontent.com/2911489/202918407-79645ff3-8d4e-4fb1-adf7-c5b1f7bb95ca.png">
+<img width="901" alt="reconcileDialogBox" src="https://github.com/ikyriazi/openrefine/assets/2911489/8cc0cc1d-dd72-4630-93ab-528917d7ea0d">
 
-In order to import the German Wikidata reconciliation service, we will have to click on `Add standard service...` and provide `https://wikidata.reconci.link/de/api` as the service's URL value. The service should be now added in our list of reconciliation services:
+In order to import the Greek Wikidata reconciliation service, we will have to click on `Add standard service...` and provide `https://wikidata.reconci.link/el/api` as the service's URL value. The service should be now added in our list of reconciliation services:
 
 <img width="210" alt="reconciliationServices" src="https://user-images.githubusercontent.com/2911489/202918796-37085876-32f3-4ee7-bab1-56a35452d9db.png">
 
