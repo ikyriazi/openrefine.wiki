@@ -73,7 +73,8 @@ After having cleaned out data it is now time to match them to existing Wikidata 
 
 For each of the respective columns we will have to select the `Reconcile` option:
  
-<img width="309" alt="startReconciling" src="https://user-images.githubusercontent.com/2911489/202917903-08a86042-dc5c-4949-bd6b-7c85aaf0a517.png">
+<img width="309" alt="startReconciling" src="https://github.com/ikyriazi/openrefine/assets/2911489/0a8cbd29-5589-481b-9804-816fc7b31cae">
+
 
 #### Adding Wikidata reconciliation services
 <u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). Although this could be enough for our purposes, we will also install the German **Wikidata reconciliation service**. The difference between them lies only in the language in which we receive the reconciliation results.
