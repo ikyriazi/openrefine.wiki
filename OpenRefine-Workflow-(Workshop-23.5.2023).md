@@ -113,7 +113,9 @@ Our data should look like this (open image in a new tab):
 
 <img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d71b570b-c135-4671-9c66-7626016c79cd">
 
-Our data is now ready to be uploaded to Wikidata, however **we need first to create a schema** for mapping to the Wikidata ontology/model (as already [defined](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) by the project team).
+#### Design the mapping model
+
+Our data is ready to be uploaded to Wikidata, however **we need first to create a schema** based on a mapping model, which we design ourselves:
 
 #### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
