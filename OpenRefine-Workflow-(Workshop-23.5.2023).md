@@ -119,14 +119,14 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 
 | Property (predicate) | Property qualifier (required) |
 | --- | --- |
-| instance of | |
-| collection creator | |
-| start of covered period | |
-| end of covered period | |
-| location | |
-| inventory number | collection |
-| language of work or name | |
-| described at URL | language of work or name |
+| instance of / είναι | |
+| collection creator / παραγωγός συλλογής | |
+| start of covered period / αρχική ημερομηνία περιεχομένου| |
+| end of covered period / τελική ημερομηνία περιεχομένου | |
+| location / τοποθεσία | |
+| inventory number / αριθμός καταχώρησης | collection / συλλογή |
+| language of work or name / γλώσσα του έργου | |
+| described at URL / περιγράφεται στο URL | language of work or name / γλώσσα του έργου |
 
 #### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
