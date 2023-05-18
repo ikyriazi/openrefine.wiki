@@ -120,13 +120,13 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 | Property (predicate) | Property qualifier (required) |
 | --- | --- |
 | instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | |
-| collection creator / παραγωγός συλλογής | |
-| start of covered period / αρχική ημερομηνία περιεχομένου| |
-| end of covered period / τελική ημερομηνία περιεχομένου | |
-| location / τοποθεσία | |
-| inventory number / αριθμός καταχώρησης | collection / συλλογή |
-| language of work or name / γλώσσα του έργου | |
-| described at URL / περιγράφεται στο URL | language of work or name / γλώσσα του έργου |
+| collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | |
+| start of covered period / αρχική ημερομηνία περιεχομένου ([P7103](https://www.wikidata.org/wiki/Property:P7103)) | |
+| end of covered period / τελική ημερομηνία περιεχομένου ([P7104](https://www.wikidata.org/wiki/Property:P7104)) | |
+| location / τοποθεσία ([P276](https://www.wikidata.org/wiki/Property:P276)) | |
+| inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) |
+| language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
+| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) |
 
 #### Create a new schema
 In order to create the Wikidata schema, we will need first to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
