@@ -136,7 +136,7 @@ In order to implement the designed model, we will need to select the option `Edi
 
 You should now be able see something similar to the image below. What you see is the columns names (the reconciled ones having a green bar underneath them):
 
-<img width="1130" alt="emptySchema" src="https://user-images.githubusercontent.com/2911489/203307224-bdef26b7-e137-4167-b97d-0e94b26066b2.png">
+<img width="1130" alt="emptySchema" src="https://github.com/ikyriazi/openrefine/assets/2911489/bdbc03ab-61cb-467b-9096-38653b233254">
 
 We are now ready to start creating the schema, and for this we need first to select the option `+ add item`.
 
