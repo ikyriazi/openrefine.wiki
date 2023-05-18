@@ -29,13 +29,13 @@ After importing your data your screen should look like this (open eventually the
 
 ![importData2](https://github.com/ikyriazi/openrefine/assets/2911489/bb4f977b-2e2b-4417-bcde-f29bca0ba7c1)
 
-In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows" on the top of your window:
+<!-- In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows" on the top of your window:
 
 <img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
 
 As you examine now your data, you will notice that some columns include linked values (in blue), whereas other columns have only plain text. The linked values are actually <u>reconciled</u> values and they are the ones that have been matched to Wikidata items, a prerequisite for uploading our datasets to Wikidata.
 
-A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.<br/><br/><br/>
+A short hint on **reconciliation**: Reconciliation is the process of matching a dataset with that of an external source. We will work on it in one of the following steps.<br/><br/><br/> -->
 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
