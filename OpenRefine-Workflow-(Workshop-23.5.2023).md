@@ -29,6 +29,7 @@ After importing your data your screen should look like this (open eventually the
 
 ![importData2](https://user-images.githubusercontent.com/2911489/202909749-c88b5fe9-d105-409b-9a93-708dcf76f483.png)
 
+
 In order to have a better overview of your data, it is also suggested that you switch your view to seeing all datasets in a single screen. In order to do this, just click on "show `50` rows" on the top of your window:
 
 <img width="469" alt="rows" src="https://user-images.githubusercontent.com/2911489/202911699-4043ed9e-4b59-46ce-bef0-fed46961b249.png">
