@@ -48,7 +48,7 @@ This is where the function of splitting a column into several columns comes in h
 <img width="416" alt="splittingColumns" src="https://github.com/ikyriazi/openrefine/assets/2911489/d6b86ff7-ec28-44cb-9c8b-074536771bf2">
 
 
-In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. It is suggested that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process, as well as the box at `Guess cell type`:
+In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. Make sure that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process, as well as the box at `Guess cell type`:
 
 <img width="505" alt="splitColumns_dialogBox" src="https://github.com/ikyriazi/openrefine/assets/2911489/ff1b05a3-9edf-4982-b3cf-1dbf5e8c81f4">
 <br/><br/>
