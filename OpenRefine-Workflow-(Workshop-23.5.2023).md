@@ -53,9 +53,10 @@ In the opened-up dialog box you get the possibility to define the separator (in 
 <img width="505" alt="splitColumns_dialogBox" src="https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png">
 
 #### Trim leading whitespaces
-If you check the newly created column `Objekttypen 2`, you will notice that the filled cells (rows 11, 27, 37, etc.) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
+If you check the newly created column `Γλώσσα τεκμηρίων 2`, you will notice that the filled cells (rows 1 and 3) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
 
 <img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
+
 
 After having executed this operation, there should be no whitespace before any values in this column.<br/><br/><br/>
 
