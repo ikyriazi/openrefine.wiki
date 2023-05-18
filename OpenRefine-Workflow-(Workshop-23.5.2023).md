@@ -50,7 +50,8 @@ This is where the function of splitting a column into several columns comes in h
 
 In the opened-up dialog box you get the possibility to define the separator (in this case: `,`) and to remove (or not) the original column after splitting. It is suggested that you uncheck the box at `Remove this column`, so that you can have a better overview of the splitting process:
 
-<img width="505" alt="splitColumns_dialogBox" src="https://user-images.githubusercontent.com/2911489/202913054-563d3e30-4eb6-4d1a-aa53-7b63c229be3d.png">
+<img width="505" alt="splitColumns_dialogBox" src="https://github.com/ikyriazi/openrefine/assets/2911489/ff1b05a3-9edf-4982-b3cf-1dbf5e8c81f4">
+
 
 #### Trim leading whitespaces
 If you check the newly created column `Γλώσσα τεκμηρίων 2`, you will notice that the filled cells (rows 1 and 3) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
