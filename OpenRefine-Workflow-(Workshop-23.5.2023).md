@@ -55,8 +55,7 @@ In the opened-up dialog box you get the possibility to define the separator (in 
 #### Trim leading whitespaces
 If you check the newly created column `Γλώσσα τεκμηρίων 2`, you will notice that the filled cells (rows 1 and 3) have a whitespace before their values. In order to reconcile these values, though, you will need first to trim the whitespaces. For this we will need the operation `Trim leading and trailing whitespace` that is provided under the `Edit cells` menu: 
 
-<img width="441" alt="trimWhitespace" src="https://user-images.githubusercontent.com/2911489/202914711-b928b3e1-eb5d-4794-a7be-31a591f796b4.png">
-
+<img width="441" alt="trimWhitespace" src="https://github.com/ikyriazi/openrefine/assets/2911489/d7fa136e-220f-4397-a6e1-ac1413d3f3ad">
 
 After having executed this operation, there should be no whitespace before any values in this column.<br/><br/><br/>
 
