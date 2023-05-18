@@ -85,7 +85,8 @@ After having clicked on `Start reconciling...` we get the following dialog box:
 
 In order to import the Greek Wikidata reconciliation service, we will have to click on `Add standard service...` and provide `https://wikidata.reconci.link/el/api` as the service's URL value. The service should be now added in our list of reconciliation services:
 
-<img width="210" alt="reconciliationServices" src="https://user-images.githubusercontent.com/2911489/202918796-37085876-32f3-4ee7-bab1-56a35452d9db.png">
+<img width="210" alt="reconciliationServices" src="https://github.com/ikyriazi/openrefine/assets/2911489/0068e2bc-5489-4404-a2e0-ea22f2316657">
+
 
 Now we are ready to proceed with the main reconciliation function, which is identical for all columns.
 As a rule of thumb it is suggested that you always select the option `Reconcile against no particular type` and uncheck the box at `Auto-match candidates with high confidence` in the reconciliation window. <u>You can also ignore the content in the grey area</u>, as it may be different, depending on the column you are reconciling:
