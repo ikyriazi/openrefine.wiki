@@ -103,9 +103,11 @@ After the Wikidata reconciliation has been completed, each cell should get a lis
 
 <u>It must be noted</u> that possibly a desired Wikidata item is not listed in the results list. If this is the case, we need first to try the `Search for match` option, in order to search for the desired Wikidata item ourselves. If Wikidata doesn't have a matching item at all, one can create a new item by clicking on `Create new item`. If the item has been indeed listed in the results (e.g. `Αγγλικά` in the example above), we can click on its `double tick symbol`, in order to match the item to this cell and all identical ones in the column.
 
-→ <u>Note</u>: Since the `Τίτλος αρχείου [el]` column is the main column for creating Wikidata items, we should make sure that each value has been checked correctly for any matches. In case no match is found, the option `Create new item` has to be selected in this column, otherwise no upload to Wikidata will be possible:
+→ <u>Note</u>: Since the `Τίτλος αρχείου [el]` column is the main column for creating Wikidata items, we should make sure that each value has been checked correctly for any matches. In case no match is found, the option `Create new item` <u>has to be selected</u> in this column, otherwise no upload to Wikidata will be possible:
 
 ![Create new item](https://github.com/ikyriazi/openrefine/assets/2911489/042c054a-55e3-40e6-9f69-8e40e7e5baf7)
+
+_By the end of the workshop all items will have been uploaded to Wikidata, so that if you are going through these steps anew, the reconciled values will look differently!_
 
 
 
@@ -218,7 +220,6 @@ After the schema has been completed your statements should look like this (open 
 
 In case you haven't reached this stage, you can check the final version of the project file([archives_Reconciled_withSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_withSchema.openrefine.tar.gz)), to see how the end schema should look like in OpenRefine. 
 
-_By the end of the workshop all items will be uploaded to Wikidata, so that the reconciled values will look differently._
 <br/><br/><br/>
 
 ### Upload data
