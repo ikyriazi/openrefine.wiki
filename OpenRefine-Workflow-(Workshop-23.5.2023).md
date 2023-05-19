@@ -216,9 +216,9 @@ After the schema has been completed your statements should look like this (open 
 ![Screenshot statements](https://github.com/ikyriazi/openrefine/assets/2911489/09ae5845-890e-416e-ab07-7f8ac88d2e29)
 
 
-You can also check the final version of the project file([datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)), to see how the end schema* should look like in OpenRefine. 
+In case you haven't reached this stage, you can check the final version of the project file([archives_Reconciled_withSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_withSchema.openrefine.tar.gz)), to see how the end schema should look like in OpenRefine. 
 
-_*The workshop data has been actually already uploaded to Wikidata. In case you want to re-upload the data (see section [below](#upload-data)) with the **<u>complete</u>** schema, you are welcome to do so. However, <u>you are kindly asked to remove the `Titelbild(Filename)` column from the project as well as the `image (P18)` statement from the schema</u> because of a buggy operation when re-uploading images to Wikidata. Thank you!_
+_By the end of the workshop all items will be uploaded to Wikidata, so that the reconciled values will look differently._
 <br/><br/><br/>
 
 ### Upload data
