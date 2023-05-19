@@ -182,10 +182,10 @@ Now `add terms` to the schema to specify the Wikidata item label and description
 
 | Item terms | Language | Term values |
 | --- | --- | --- |
-| Label | el | column: `Τίτλος αρχείου [el]` |
-| Label | en | column: `Τίτλος αρχείου [en]` |
-| Description | el | column: `Περιγραφή [el]` |
-| Description | en | column: `Περιγραφή [en]` |
+| Label | el | column `Τίτλος αρχείου [el]` |
+| Label | en | column `Τίτλος αρχείου [en]` |
+| Description | el | column `Περιγραφή [el]` |
+| Description | en | column `Περιγραφή [en]` |
 
 Your screen should now look like this (don't forget to regularly press the `Save schema` button):
 ![Terms within schema](https://github.com/ikyriazi/openrefine/assets/2911489/6cbb947f-cb83-4078-8a2a-3635c2d5de9e)
@@ -197,10 +197,14 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
-| instance of ([P31](https://www.wikidata.org/wiki/Property:P31)) | fixed value: open data ([Q309901](https://www.wikidata.org/wiki/Q309901)) | - | - |
-| ~ | fixed value: data set ([Q1172284](https://www.wikidata.org/wiki/Q1172284)) | - | - |
-| creator ([P170](https://www.wikidata.org/wiki/Property:P170)) | column: `Institution (reconciled)` | - | - |
-| described at URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column: `URL (CdV)` | language of work or name ([P407](https://www.wikidata.org/wiki/Property:P407)) | German ([Q188](https://www.wikidata.org/wiki/Q188)) |
+| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | | | |
+| collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | | | |
+| start of covered period / αρχική ημερομηνία περιεχομένου ([P7103](https://www.wikidata.org/wiki/Property:P7103)) | | | |
+| end of covered period / τελική ημερομηνία περιεχομένου ([P7104](https://www.wikidata.org/wiki/Property:P7104)) | | | |
+| location / τοποθεσία ([P276](https://www.wikidata.org/wiki/Property:P276)) | | | |
+| inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) | |
+| language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | | | |
+| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
 
 
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
