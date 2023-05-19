@@ -214,7 +214,7 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column `URL` | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` ([Q9129](https://www.wikidata.org/wiki/Q9129)) |
 
 
-After the schema has been completed your statements should look like this (open eventually the image in a separate tab, so that it looks larger):
+After the schema has been completed, your statements should look like this (open eventually the image in a separate tab, so that it looks larger):
 ![Screenshot statements](https://github.com/ikyriazi/openrefine/assets/2911489/09ae5845-890e-416e-ab07-7f8ac88d2e29)
 
 
@@ -234,14 +234,15 @@ If you are not logged in to Wikidata yet, a login popup will open.
 
 Enter your Wikidata account login data at `Username` and `Password` and then click `Log in`. 
 
-An info popup will be displayed, which you should skip for now, click `Ok`. 
+An info popup may be displayed, which you should skip for now; click `Ok`. 
 
 ![image](https://user-images.githubusercontent.com/1244398/203616393-87fb3851-3569-4c22-92b9-6224848bda20.png)
 
-Before uploading edits to Wikidata, the number of edits and the warnings ignored so far are displayed as a precaution. 
+Before uploading edits to Wikidata, the number of edits and any warnings are displayed as a precaution. 
 
-![image](https://user-images.githubusercontent.com/1244398/203619301-953ab3ea-c46b-4bc9-bec6-e3279291d94c.png)
+![upload screen](https://github.com/ikyriazi/openrefine/assets/2911489/6780f5e5-3cda-4c5f-8fa3-5244a6cfa714)
 
-If you are really sure that the edits can be uploaded, include a meaningful description of the edit at `summary`, e.g. "Upload Coding da Vinci datasets", and then click `Upload edits`. That's all.
 
-<!--- ### Quality assurance / Check schema errors & warnings --->
+If you are really sure that the edits can be uploaded, include a meaningful description of the edit at `summary`, e.g. "Upload Greek archives", and then click `Upload edits`.
+
+That's all. You made it! 👏 ✨ 
