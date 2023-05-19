@@ -211,9 +211,7 @@ After the schema has been completed your statements should look like this (open 
 ![Screenshot statements](https://github.com/ikyriazi/openrefine/assets/2911489/09ae5845-890e-416e-ab07-7f8ac88d2e29)
 
 
-
-
-<u>Note</u>: The above schema is only **<u>part</u>** of the whole schema to be used when uploading the CdV datasets to Wikidata. If you want to work on the rest of the schema, you are advised to use the data model described in the [WikiProject](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) as your basis for creating `statements` and adding `qualifiers`, where necessary. You can also check with the final version of the project file([datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)), to see how the end schema* should look like in OpenRefine. 
+You can also check the final version of the project file([datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)), to see how the end schema* should look like in OpenRefine. 
 
 _*The workshop data has been actually already uploaded to Wikidata. In case you want to re-upload the data (see section [below](#upload-data)) with the **<u>complete</u>** schema, you are welcome to do so. However, <u>you are kindly asked to remove the `Titelbild(Filename)` column from the project as well as the `image (P18)` statement from the schema</u> because of a buggy operation when re-uploading images to Wikidata. Thank you!_
 <br/><br/><br/>
