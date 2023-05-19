@@ -207,9 +207,11 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column `URL` | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` ([Q9129](https://www.wikidata.org/wiki/Q9129)) |
 
 
-After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
+After the schema has been completed your statements should look like this (open eventually the image in a separate tab, so that it looks larger):
 
-![image](https://user-images.githubusercontent.com/1244398/203610699-a95a3ce8-aeb9-4047-98da-96074a8c7d88.png)
+![Screenshot statements 1](https://github.com/ikyriazi/openrefine/assets/2911489/153c0205-fbef-49e2-9ef8-49e8a642bd46)
+![Screenshot statements 2](https://github.com/ikyriazi/openrefine/assets/2911489/c641386e-41ba-436d-862d-072eaeba0121)
+
 
 <u>Note</u>: The above schema is only **<u>part</u>** of the whole schema to be used when uploading the CdV datasets to Wikidata. If you want to work on the rest of the schema, you are advised to use the data model described in the [WikiProject](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Data_model_for_CdV_datasets) as your basis for creating `statements` and adding `qualifiers`, where necessary. You can also check with the final version of the project file([datasets_Reconciled_withSchema.tar.gz](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/datasets_Reconciled_withSchema.tar.gz)), to see how the end schema* should look like in OpenRefine. 
 
