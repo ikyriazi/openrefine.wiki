@@ -174,7 +174,7 @@ The schema is used to describe how the data in each row is mapped to Wikidata pr
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
 ##### <u>Reconciled items</u>
-First `add item` into the schema and drag & drop the reconciled column `Τίτλος αρχείου [el]` there (since we are creating Wikidata instances/items for each archive). 
+First `add item` into the schema and **drag & drop** the reconciled column `Τίτλος αρχείου [el]` there (since we are creating Wikidata instances/items for each archive). 
 
 
 ##### <u>Terms</u>
@@ -197,14 +197,14 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
-| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | | | |
+| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | `archives / αρχείο` | | |
 | collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | | | |
 | start of covered period / αρχική ημερομηνία περιεχομένου ([P7103](https://www.wikidata.org/wiki/Property:P7103)) | | | |
 | end of covered period / τελική ημερομηνία περιεχομένου ([P7104](https://www.wikidata.org/wiki/Property:P7104)) | | | |
 | location / τοποθεσία ([P276](https://www.wikidata.org/wiki/Property:P276)) | | | |
 | inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) | |
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | | | |
-| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
+| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` |
 
 
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
