@@ -197,14 +197,14 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
-| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | `archives / αρχείο` | | |
+| instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | `archives / αρχείο` ([Q56648173](https://www.wikidata.org/wiki/Q56648173)) | | |
 | collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | column `Παραγωγός` | | |
 | start of covered period / αρχική ημερομηνία περιεχομένου ([P7103](https://www.wikidata.org/wiki/Property:P7103)) | column `Αρχή συλλογής` | | |
 | end of covered period / τελική ημερομηνία περιεχομένου ([P7104](https://www.wikidata.org/wiki/Property:P7104)) | column `Τέλος συλλογής` | | |
 | location / τοποθεσία ([P276](https://www.wikidata.org/wiki/Property:P276)) | column `Φορέας / Αποθετήριο` | | |
 | inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | column `Τοπικός κωδικός αναγνώρισης` | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) | column `Φορέας / Αποθετήριο` |
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | columns `Γλώσσα τεκμηρίων x` | | |
-| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column `URL` | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` |
+| described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column `URL` | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` ([Q9129](https://www.wikidata.org/wiki/Q9129)) |
 
 
 After the schema has been completed your screen should look like this (open eventually the image in a separate tab, so that it looks larger):
