@@ -1,4 +1,4 @@
-The following steps are the ones presented and worked with during the workshop on May 23th, 2023. This list is **<u>indicative</u>** of the steps that my be needed for uploading data to Wikidata via OpenRefine.
+The following steps are the ones presented and worked with during the workshop on May 23th, 2023. This list is **<u>indicative</u>** of all the steps that my be needed for uploading data to Wikidata via OpenRefine.
 
 **Part A**
 - [Import data in OpenRefine](#import-data-in-openrefine)
