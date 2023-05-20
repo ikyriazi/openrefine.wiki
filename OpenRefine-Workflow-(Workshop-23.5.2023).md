@@ -127,7 +127,7 @@ Our data should look like this (open image in a new tab):
 
 Our data is ready to be uploaded to Wikidata, however **we need first to create a schema** based on a mapping model, which we design ourselves:
 
-| Property of the archive (predicate) | Property qualifier (required) |
+| Archive properties (Wikidata) | Property qualifiers (required) |
 | --- | --- |
 | instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | |
 | collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | |
@@ -137,6 +137,7 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 | inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) |
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) |
+
 <br/><br/>
 
 #### Create the schema in OpenRefine
