@@ -183,7 +183,7 @@ The `Statements` section corresponds to the statements that constitute the core 
 <br/><br/>
 
 #### Fill in the schema
-The schema is used to describe how the data in each row is mapped to Wikidata property values.
+The schema is used to describe how the data is mapped to Wikidata property values.
 <!--- [add possibly a list/table of the statements and qualifiers to be filled out by the participants. use [https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements](https://www.wikidata.org/wiki/Wikidata:WikiProject_Coding_da_Vinci/Datasets#Statements) and [schema.json](https://github.com/codingdavinci/data/raw/main/workshops/workshop_20221125/schema.json) as basis] --->
 
 ##### <u>Reconciled items</u>
@@ -205,8 +205,8 @@ Your screen should now look like this (don't forget to regularly press the `Save
 
 
 ##### <u>Statements</u>
-Now `add statements` to the schema to specify the Wikidata properties or qualifiers, the column values should be assigned to. 
-You can also specify fixed values for Wikidata properties and qualifiers, which should be common for all items.
+Now `add statements` to the schema to specify the Wikidata properties or qualifiers, to which the column values should be assigned. 
+You can also specify fixed values for Wikidata properties and qualifiers, which will be common for all items.
 
 | Property | Property values | Qualifier | Qualifier values |
 | --- | --- | --- | --- |
