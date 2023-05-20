@@ -10,7 +10,7 @@ The following steps are the ones presented and worked with during the workshop o
   - [Matching cell values to reconciliation results](#matching-cell-values-to-reconciliation-results)
 
 **Part B**
-- [Create Wikidata schema in OpenRefine](#create-wikidata-schema-in-openrefine)
+- [Create a Wikidata schema in OpenRefine](#create-a-wikidata-schema-in-openrefine)
   - [Design the mapping model](#design-the-mapping-model)
   - [Create the schema in OpenRefine](#create-the-schema-in-openrefine)
   - [Understanding the Wikidata schema architecture](#understanding-the-wikidata-schema-architecture)
@@ -115,7 +115,7 @@ _By the end of the workshop all items will have been uploaded to Wikidata, so th
 <br/><br/>
 
 ## Part B
-### Create Wikidata schema in OpenRefine
+### Create a Wikidata schema in OpenRefine
 After the reconciliation process has been completed, you should now see a green bar on top of all reconciled columns: `Τίτλος αρχείου [el]`, `Τίτλος αρχείου [en]`, `Παραγωγός`, `Φορέας / Αποθετήριο`, `Γλώσσα τεκμηρίων 1`, `Γλώσσα τεκμηρίων 2`, `Γλώσσα τεκμηρίων 3`. If you haven't reached this stage yet, or you would like to keep working from this stage on, you can import the project at its current status here: [archives_Reconciled_noSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_noSchema.openrefine.tar.gz)
 
 Our data should look like this (open image in a new tab):
