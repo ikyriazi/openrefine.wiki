@@ -227,7 +227,7 @@ After the schema has been completed, your statements should look like this (open
 
 In case you haven't reached this stage, you can check the final version of the project file([archives_Reconciled_withSchema.openrefine.tar.gz](https://github.com/ikyriazi/openrefine/raw/main/workshop20230523/archives_Reconciled_withSchema.openrefine.tar.gz)), to see how the end schema should look like in OpenRefine. 
 
-<br/><br/><br/>
+<br/><br/>
 
 ### Upload data
 
