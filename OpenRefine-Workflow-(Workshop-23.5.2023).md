@@ -180,6 +180,7 @@ These terms together with `lang` correspond to the retrospective <u>terms</u> se
 The `Statements` section corresponds to the statements that constitute the core of a Wikidata item's description and follow the triple principle of `Subject (Item)` → `Predicate (Property)` → `Object (Item/Value)`. Many such statements can be refined with `qualifiers`, that can add information and refine the stated concepts. The following example on the English writer [Douglas Adams](https://www.wikidata.org/wiki/Q42) is indicative of this structure:
 
 <img width="817" alt="statements" src="https://user-images.githubusercontent.com/2911489/203339444-eda89450-ed79-4399-877e-7798e89b5d9b.png">
+<br/><br/>
 
 #### Fill in the schema
 The schema is used to describe how the data in each row is mapped to Wikidata property values.
