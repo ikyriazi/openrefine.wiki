@@ -41,7 +41,7 @@ A short hint on **reconciliation**: Reconciliation is the process of matching a 
 ### Prepare data for reconciliation and uploading
 Before we reconcile our data (= match them with Wikidata items) and upload them to Wikidata, we need first to clean or edit them. This includes - among other things - the editing of columns, as we will see in the following exercise.
 #### Splitting a column into several columns
-For this part we will first work with the column `Γλώσσα τεκμηρίων`. This column includes the language(s) in which the archival items are written. As this is information with corresponding items in Wikidata, we will first need to reconcile it. However, some data (rows) includes more than one languages, e.g. the Ioannis Psycharis Archive (row 3), which includes material in `Γαλλικά`, `Ελληνικά` and `Ιταλικά`. In order to reconcile these values, we will first need to get them in separate columns.
+For this part we will first work with the column `Γλώσσα τεκμηρίων`. This column includes the language(s) in which the archival items are written. As the language values have corresponding items in Wikidata, we will first need to reconcile them. However, some data (rows) include more than one languages, e.g. the Ioannis Psycharis Archive (row 3), which includes material in `Γαλλικά`, `Ελληνικά` and `Ιταλικά`. In order to reconcile these values, we will first need to get them in separate columns.
 
 This is where the function of splitting a column into several columns comes in handy. You can find this operation at `Edit column` → `Split into several columns....` under each column, in this case under `Γλώσσα τεκμηρίων`:
 
