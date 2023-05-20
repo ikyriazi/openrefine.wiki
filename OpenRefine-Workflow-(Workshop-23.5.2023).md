@@ -120,7 +120,8 @@ After the reconciliation process has been completed, you should now see a green 
 
 Our data should look like this (open image in a new tab):
 
-<img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d71b570b-c135-4671-9c66-7626016c79cd">
+<img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d83b9191-a24c-4599-9184-1832bae81f8e">
+
 
 #### Design the mapping model
 
