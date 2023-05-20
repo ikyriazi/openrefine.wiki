@@ -77,7 +77,7 @@ For each of the respective columns we will have to select the `Reconcile` option
 
 
 #### Adding Wikidata reconciliation services
-<u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). For our purposes, we will also install the Greek **Wikidata reconciliation service**. The difference between them lies only in the language in which we receive the reconciliation results.
+<u>The first time you will be using Openrefine</u>, it is very possible that you will have only the English **Wikidata reconciliation service** activated (by default). For our purposes, we will also install the Greek **Wikidata reconciliation service**. The difference between them lies in the language in which we receive the reconciliation results.
 
 After having clicked on `Start reconciling...` we get the following dialog box:
 
