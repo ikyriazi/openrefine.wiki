@@ -219,7 +219,7 @@ You can also specify fixed values for Wikidata properties and qualifiers, which 
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | columns `Γλώσσα τεκμηρίων x` | | |
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | column `URL` | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | `Greek / Ελληνικά` ([Q9129](https://www.wikidata.org/wiki/Q9129)) |
 
-
+<br/>
 After the schema has been completed, your statements should look like this (open eventually the image in a separate tab, so that it looks larger):
 ![Screenshot statements](https://github.com/ikyriazi/openrefine/assets/2911489/09ae5845-890e-416e-ab07-7f8ac88d2e29)
 
