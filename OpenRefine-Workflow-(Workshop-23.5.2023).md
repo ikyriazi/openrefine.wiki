@@ -121,13 +121,13 @@ After the reconciliation process has been completed, you should now see a green 
 Our data should look like this (open image in a new tab):
 
 <img width="1242" alt="reconciledData" src="https://github.com/ikyriazi/openrefine/assets/2911489/d83b9191-a24c-4599-9184-1832bae81f8e">
-
+<br/><br/>
 
 #### Design the mapping model
 
 Our data is ready to be uploaded to Wikidata, however **we need first to create a schema** based on a mapping model, which we design ourselves:
 
-| Property (predicate) | Property qualifier (required) |
+| Property of the archive (predicate) | Property qualifier (required) |
 | --- | --- |
 | instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | |
 | collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | |
@@ -137,6 +137,7 @@ Our data is ready to be uploaded to Wikidata, however **we need first to create 
 | inventory number / αριθμός καταχώρησης ([P217](https://www.wikidata.org/wiki/Property:P217)) | collection / συλλογή ([P195](https://www.wikidata.org/wiki/Property:P195)) |
 | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) | |
 | described at URL / περιγράφεται στο URL ([P973](https://www.wikidata.org/wiki/Property:P973)) | language of work or name / γλώσσα του έργου ([P407](https://www.wikidata.org/wiki/Property:P407)) |
+<br/><br/>
 
 #### Create the schema in OpenRefine
 In order to implement the designed model, we will need to select the option `Edit Wikibase schema` in the Extensions drop-down menu:
@@ -148,6 +149,7 @@ You should now be able see something similar to the image below. What you see is
 <img width="1130" alt="emptySchema" src="https://github.com/ikyriazi/openrefine/assets/2911489/bdbc03ab-61cb-467b-9096-38653b233254">
 
 We are now ready to start creating the schema, and for this we need first to select the option `+ add item`.
+<br/><br/>
 
 #### Understanding the Wikidata schema architecture
 
