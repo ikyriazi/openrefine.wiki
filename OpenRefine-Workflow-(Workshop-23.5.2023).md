@@ -89,7 +89,7 @@ In order to import the Greek Wikidata reconciliation service, we will have to cl
 <br/><br/>
 
 Now we are ready to proceed with the main reconciliation function, which is identical for all columns.
-As a rule of thumb it is suggested that you always select the option `Reconcile against no particular type` and uncheck the box at `Auto-match candidates with high confidence` in the reconciliation window. <u>You can also ignore the content in the grey area</u>, as it may be different, depending on the column you are reconciling:
+As a rule of thumb it is suggested that you always select the option `Reconcile against no particular type` and uncheck the box at `Auto-match candidates with high confidence` in the reconciliation window. (<u>You can ignore the content in the grey area</u>, as it will be different, depending on the column you are reconciling):
 
 <img width="900" alt="reconciliationWindow" src="https://github.com/ikyriazi/openrefine/assets/2911489/5f8e8297-bc0c-41dd-b9f4-85c7c6583bee">
 
