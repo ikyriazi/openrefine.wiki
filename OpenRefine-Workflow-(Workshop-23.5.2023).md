@@ -208,7 +208,7 @@ Your screen should now look like this (don't forget to regularly press the `Save
 Now `add statements` to the schema to specify the Wikidata properties or qualifiers, to which the column values should be assigned. 
 You can also specify fixed values for Wikidata properties and qualifiers, which will be common for all items.
 
-| Property | Property values | Qualifier | Qualifier values |
+| Property | Property values | Qualifier (required) | Qualifier values |
 | --- | --- | --- | --- |
 | instance of / είναι ([P31](https://www.wikidata.org/wiki/Property:P31)) | `archives / αρχείο` ([Q56648173](https://www.wikidata.org/wiki/Q56648173)) | | |
 | collection creator / παραγωγός συλλογής ([P6241](https://www.wikidata.org/wiki/Property:P6241)) | column `Παραγωγός` | | |
