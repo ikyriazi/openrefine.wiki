@@ -171,7 +171,7 @@ By expanding the `Terms` section of the schema, we can see that we have the poss
 
 <img width="1133" alt="emptySchema3" src="https://user-images.githubusercontent.com/2911489/203330015-0ba81006-0b32-4eb9-805c-124cb6232d7b.png">
 
-These terms together with `lang` correspond to the retrospective terms section of a Wikidata item:
+These terms together with `lang` correspond to the retrospective <u>terms</u> section of a Wikidata item:
 
 <img width="1063" alt="itemExample_2" src="https://user-images.githubusercontent.com/2911489/203330073-5f2c8619-dc5c-4bba-8a47-405d0eea0f65.png">
 
