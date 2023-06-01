@@ -1,6 +1,8 @@
 The following steps are the ones presented and worked with during the workshop on May 23th, 2023. This list is **<u>indicative</u>** of all the steps that my be needed for uploading data to Wikidata via OpenRefine.
 
+/////////////
 **Important notice (as of May 2023)**: Please use the version [3.6.2](https://github.com/OpenRefine/OpenRefine/releases/tag/3.6.2) of OpenRefine for this workshop. Newer versions don't succeed in uploading data to Wikidata.
+/////////////
 
 **Part A**
 - [Import data in OpenRefine](#import-data-in-openrefine)
